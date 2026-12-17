@@ -2,7 +2,7 @@
 
 How did survival vary by passenger class and sex, and how were age and fare related to the outcome?
 
-![Survival rates by class and sex](Visualizations/1_survival.png)
+![Survival rates by class and sex](1_survival.png)
 
 ## Main findings
 
